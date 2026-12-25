@@ -1,12 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Vincent Lovero Homepage</title>
+    <title>Vincent Lovero</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Vincent Lovero — Postdoctoral researcher at LBNL with a Ph.D. in Applied Mathematics from UC Davis, specializing in high-performance numerical algorithms and scalable scientific computing.">
+    <meta property="og:title" content="Vincent Lovero">
+    <meta property="og:description"
+        content="Postdoctoral researcher at LBNL with a Ph.D. in Applied Mathematics from UC Davis, specializing in high-performance numerical algorithms and scalable scientific computing.">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
         html,
@@ -19,10 +25,70 @@
         h6 {
             font-family: "Roboto", sans-serif
         }
+
+        body {
+            background-color: #181818;
+        }
+
+        .skill-group {
+            margin-bottom: 14px;
+        }
+
+        .skill-category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #b0b0b0;
+            margin: 10px 0 6px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .skill-tag {
+            background-color: #242424;
+            color: #f1f1f1;
+            border: 1px solid #3a3a3a;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 0.85rem;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .skill-tag:hover {
+            border-color: #ff5722;
+            color: #ff5722;
+        }
+
+        .lang-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px;
+        }
+
+        .lang-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px solid #242424;
+        }
+
+        .lang-item:last-child {
+            border-bottom: none;
+        }
+
+        .lang-level {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+        }
     </style>
 </head>
 
-<body bgcolor="#181818">
+<body>
 
     <div class="w3-content w3-margin-top" style="max-width:1400px;">
 
@@ -38,63 +104,71 @@
                         </div>
                     </div>
                     <div class="w3-container">
-                        <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-deep-orange"></i>UC Davis
-                            PhD
-                            Candidate</p>
-                        <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-deep-orange"></i>Davis, Ca</p>
-                        <p><i
-                                class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-deep-orange"></i>vllovero@ucdavis.edu
+                        <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-deep-orange"></i>LBNL Postdoc
                         </p>
-                        <p><i class="fa fa-file-pdf-o fa-fw w3-margin-right w3-large w3-text-deep-orange"></i><a href="resume.pdf" target="_blank" style="text-decoration: none;" class="w3-hover-text-deep-orange">Resume</a></p>
+                        <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-deep-orange"></i>Davis, CA</p>
+                        <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-deep-orange"></i><a
+                                href="mailto:vllovero@lbl.gov" style="text-decoration: none;"
+                                class="w3-hover-text-deep-orange">vllovero@lbl.gov</a>
+                        </p>
+                        <p><i class="fa fa-file-pdf-o fa-fw w3-margin-right w3-large w3-text-deep-orange"></i><a
+                                href="resume.pdf" target="_blank" rel="noopener noreferrer"
+                                style="text-decoration: none;" class="w3-hover-text-deep-orange">Resume</a></p>
                         <hr>
 
                         <p class="w3-large"><b><i
                                     class="fa fa-asterisk fa-fw w3-margin-right w3-text-deep-orange"></i>Skills</b></p>
-                        <p>Math</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:100%">100%
-                            </div>
-                        </div>
-                        <p>Algorithm Design</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:90%">
-                                <div class="w3-center w3-text-white">90%</div>
-                            </div>
-                        </div>
-                        <p>Python</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:100%">100%
-                            </div>
-                        </div>
-                        <p>C</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:100%">100%
-                            </div>
-                        </div>
-                        <p>C++</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:95%">95%
-                            </div>
-                        </div>
-                        <p> </p>
-                        <p>FORTRAN</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:90%">90%
-                            </div>
-                        </div>
-                        <p> </p>
 
-                        <p class="w3-large w3-text-theme"><b><i
+                        <div class="skill-group">
+                            <p class="skill-category">Languages</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Fortran</span>
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">x86 Assembly</span>
+                                <span class="skill-tag">ARM Assembly</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <p class="skill-category">HPC &amp; Libraries</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">OpenMP</span>
+                                <span class="skill-tag">CUDA</span>
+                                <span class="skill-tag">MPI</span>
+                                <span class="skill-tag">MAGMA</span>
+                                <span class="skill-tag">LAPACK</span>
+                                <span class="skill-tag">BLAS</span>
+                                <span class="skill-tag">OpenCL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <p class="skill-category">Focus Areas</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Numerical Analysis</span>
+                                <span class="skill-tag">Numerical Linear Algebra</span>
+                                <span class="skill-tag">Dynamical Systems</span>
+                                <span class="skill-tag">ODEs / PDEs</span>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <p class="w3-large"><b><i
                                     class="fa fa-globe fa-fw w3-margin-right w3-text-deep-orange"></i>Languages</b></p>
-                        <p>English</p>
-                        <div class="w3-light-grey w3-round-xlarge">
-                            <div class="w3-round-xlarge w3-deep-orange" style="height:24px;width:100%"></div>
-                        </div>
-                        <p>Italian</p>
-                        <div class="w3-light-grey w3-round-xlarge">
-                            <div class="w3-round-xlarge w3-deep-orange" style="height:24px;width:55%"></div>
-                        </div>
-                        <p> </p>
+                        <ul class="lang-list">
+                            <li class="lang-item">
+                                <span>English</span>
+                                <span class="lang-level">Native</span>
+                            </li>
+                            <li class="lang-item">
+                                <span>Italian</span>
+                                <span class="lang-level">Intermediate</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
                 <p> </p>
@@ -105,18 +179,59 @@
 
                 <div class="w3-container w3-card w3-black w3-margin-bottom">
                     <h2 class="w3-text-white w3-padding-16"><i
+                            class="fa fa-user fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>About
+                    </h2>
+                    <div class="w3-container">
+                        <p>Postdoctoral researcher at Lawrence Berkeley National Laboratory (LBNL) with a Ph.D. in
+                            Applied Mathematics from UC Davis. My research focuses on designing high-performance
+                            numerical algorithms, developing and accelerating scalable solvers for large-scale
+                            scientific computing.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="w3-container w3-card w3-black w3-margin-bottom">
+                    <h2 class="w3-text-white w3-padding-16"><i
                             class="fa fa-file-code-o fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>Software
                     </h2>
                     <div class="w3-container">
-                        <h5 class="w3-text-white"><b>TWIST</b></h5>
-                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2023 - 2026 <span
+                        <h5 class="w3-text-white"><b>DFDM-DG</b></h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2026 - <span
                                 class="w3-tag w3-deep-orange w3-round">ongoing</span></h6>
-                        <p>Traveling Wave Software Investigation Tool written in C++.
+                        <p>A new approach to the distributional finite difference method (DFDM) that utilizes a
+                            discontinuous Galerkin (DG) formulation for improved performance and scalability.
                         </p>
                         <hr>
                     </div>
                     <div class="w3-container">
-                        <h5 class="w3-text-white"><b><a href="http://github.com/vlovero/xGGEV4">xGGEV4</a></b></h5>
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/ARMv9.2-gemm" target="_blank"
+                                    rel="noopener noreferrer">ARMv9.2-gemm</a></b></h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2026</h6>
+                        <p>High performance GEMM kernels for ARM processors with SME instructions
+                        </p>
+                        <hr>
+                    </div>
+                    <div class="w3-container">
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/twist" target="_blank"
+                                    rel="noopener noreferrer">TWIST</a></b></h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2023 - 2026
+                        </h6>
+                        <p>Traveling Wave Investigation Software Tool written in C++.
+                        </p>
+                        <hr>
+                    </div>
+                    <div class="w3-container">
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/xtgevc3" target="_blank"
+                                    rel="noopener noreferrer">xTGEVC3</a></b></h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2026</h6>
+                        <p>A novel blocked algorithm for the computation of eigenvectors for the generalized eigenvalue
+                            problem.
+                        </p>
+                        <hr>
+                    </div>
+                    <div class="w3-container">
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/xGGEV4" target="_blank"
+                                    rel="noopener noreferrer">xGGEV4</a></b></h5>
                         <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2024</h6>
                         <p>A faster and scalable generalized eigenvalue problem solver
                         </p>
@@ -130,7 +245,8 @@
                         <hr>
                     </div>
                     <div class="w3-container">
-                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/pyodepack">PyODEPack</a></b>
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/pyodepack" target="_blank"
+                                    rel="noopener noreferrer">PyODEPack</a></b>
                         </h5>
                         <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2021</h6>
                         <p>A python package that wraps a header only C++ library for numerically solving ordinary
@@ -140,11 +256,41 @@
                         <hr>
                     </div>
                     <div class="w3-container">
-                        <h5 class="w3-text-white"><a href="https://github.com/vlovero/fastfuncs">FastFuncs</a></h5>
+                        <h5 class="w3-text-white"><b><a href="https://github.com/vlovero/fastfuncs" target="_blank"
+                                    rel="noopener noreferrer">FastFuncs</a></b></h5>
                         <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2021</h6>
                         <p>A vectorized and parallelized drop-in replacement for numpy ufuncs
                         </p>
+                    </div>
+                </div>
+
+                <div class="w3-container w3-card w3-black w3-margin-bottom">
+                    <h2 class="w3-text-white w3-padding-16"><i
+                            class="fa fa-book fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>Publications
+                    </h2>
+                    <div class="w3-container">
+                        <h5 class="w3-text-white"><b><a href="https://doi.org/10.1063/5.0336554" target="_blank"
+                                    rel="noopener noreferrer">A comparison of traveling wave properties in minimal and
+                                    biophysically detailed models of cardiac tissue using a novel software tool</a></b>
+                        </h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2026</h6>
+                        <p>Vincent Lovero, Stephanie Dodson, and Timothy J. Lewis. <i>Chaos: An Interdisciplinary
+                                Journal of Nonlinear Science</i>. <a href="https://doi.org/10.1063/5.0336554"
+                                target="_blank" rel="noopener noreferrer"
+                                class="w3-text-deep-orange">doi:10.1063/5.0336554</a>
+                        </p>
                         <hr>
+                    </div>
+                    <div class="w3-container">
+                        <h5 class="w3-text-white"><b><a href="https://escholarship.org/uc/item/9rd0p9bh" target="_blank"
+                                    rel="noopener noreferrer">Comparison of Traveling Waves in Detailed Cardiac Tissue
+                                    Models Using Novel Numerical Algorithms</a></b>
+                        </h5>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2026</h6>
+                        <p>Vincent Lovero. Ph.D. Dissertation, <i>University of California, Davis</i>. <a
+                                href="https://escholarship.org/uc/item/9rd0p9bh" target="_blank"
+                                rel="noopener noreferrer" class="w3-text-deep-orange">eScholarship</a>
+                        </p>
                     </div>
                 </div>
 
@@ -154,8 +300,7 @@
                     </h2>
                     <div class="w3-container">
                         <h5 class="w3-text-white"><b>UC Davis</b></h5>
-                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2020-
-                            <span class="w3-tag w3-deep-orange w3-round">Current</span>
+                        <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2020 - 2026
                         </h6>
                         <p>Ph.D. Applied Mathematics</p>
                         <hr>
@@ -165,7 +310,6 @@
                         <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2018 - 2020
                         </h6>
                         <p>B.S. Applied Mathematics</p>
-                        <hr>
                     </div>
                 </div>
 
@@ -201,7 +345,6 @@
                         <h5 class="w3-text-white"><b>UC Davis</b></h5>
                         <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2021</h6>
                         <p>MAT 17A - Calculus for BioSci</p>
-                        <hr>
                     </div>
                 </div>
 
